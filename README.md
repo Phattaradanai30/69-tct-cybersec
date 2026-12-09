@@ -1,11 +1,11 @@
 # Hi there, I'm Phattaradanai Jaranai (Patter) 👋
 
-## 🎓 Student Info
-- **Student ID:** `0000000000000`
+## Student Info
+- **Student ID:** `6802041510309`
 
-## 🎸 Hobbies & Interests
+## Hobbies & Interests
 - **Hobbies:** Guitar, Cooking
 - **Interests:** Music, Movies
 
-## 🎯 Course Expectations
+## Course Expectations
 - To become the #1 Cybersecurity Specialist
